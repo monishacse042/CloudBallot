@@ -1,0 +1,19 @@
+.env
+.venv/
+__pycache__/
+
+# Python virtual environments
+venv/
+backend/venv/
+
+# Python cache files
+*.pyc
+__pycache__/
+
+# Local environment variables
+.env
+backend/.env
+
+# Backup files
+*.bak
+*.tmp
